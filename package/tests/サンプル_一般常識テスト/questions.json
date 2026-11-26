@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single",
+      "points": 20,
+      "category": "地理",
+      "question": "日本で最も面積の大きい都道府県はどれか。",
+      "choices": [
+        {
+          "id": "a",
+          "text": "岩手県"
+        },
+        {
+          "id": "b",
+          "text": "北海道"
+        },
+        {
+          "id": "c",
+          "text": "長野県"
+        },
+        {
+          "id": "d",
+          "text": "福島県"
+        }
+      ],
+      "answer": "b",
+      "explanation": "正解はb。北海道（約8.3万km²）が最大。\na「岩手県」\n→ 2位。本州では最大。\nd「福島県」\n→ 3位。\nc「長野県」\n→ 4位。"
+    },
+    {
+      "id": "q002",
+      "type": "multiple",
+      "points": 20,
+      "category": "理科",
+      "question": "次のうち、哺乳類をすべて選べ。",
+      "choices": [
+        {
+          "id": "a",
+          "text": "クジラ"
+        },
+        {
+          "id": "b",
+          "text": "ペンギン"
+        },
+        {
+          "id": "c",
+          "text": "コウモリ"
+        },
+        {
+          "id": "d",
+          "text": "サメ"
+        }
+      ],
+      "answer": [
+        "a",
+        "c"
+      ],
+      "explanation": "正解はaとc。クジラとコウモリは哺乳類。\nb「ペンギン」\n→ 鳥類（飛べないが鳥）。\nd「サメ」\n→ 軟骨魚類（魚類）。"
+    },
+    {
+      "id": "q003",
+      "type": "text",
+      "points": 20,
+      "category": "数学",
+      "question": "12 × 12 の値を半角数字で答えよ。",
+      "answer": [
+        "144"
+      ],
+      "explanation": "12 × 12 = 144。"
+    },
+    {
+      "id": "q004",
+      "type": "single",
+      "points": 20,
+      "category": "IT",
+      "question": "次のPythonコードを実行したときの出力はどれか。\n```\nx = [1, 2, 3]\nprint(len(x) * 2)\n```",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "[1, 2, 3, 1, 2, 3]"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "エラーになる"
+        }
+      ],
+      "answer": "c",
+      "explanation": "正解はc。len(x) は 3、それを2倍して 6。\na「3」\n→ len(x) の値そのもので、2倍していない。\nb「[1, 2, 3, 1, 2, 3]」\n→ リスト自体を2倍した x * 2 の結果。\nd「エラーになる」\n→ 整数どうしの掛け算なので、エラーにはならない。"
+    },
+    {
+      "id": "q005",
+      "type": "text",
+      "points": 20,
+      "category": "地理",
+      "question": "日本の首都はどこか。",
+      "answer": [
+        "東京",
+        "東京都",
+        "Tokyo",
+        "とうきょう"
+      ],
+      "explanation": "日本の首都は東京。"
+    }
+  ]
+}

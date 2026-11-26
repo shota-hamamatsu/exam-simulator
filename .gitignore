@@ -1,0 +1,11 @@
+# 受験ごとの解答データ（個人の成績）は管理しない
+tests/*/answers/
+**/tests/*/answers/
+# PyInstaller の中間生成物
+build/
+
+# サンプル以外の試験問題は公開しない
+ExamSimulator/tests/*
+!ExamSimulator/tests/サンプル_*/
+package/tests/*
+!package/tests/サンプル_*/

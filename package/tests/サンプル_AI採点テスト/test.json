@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "title": "サンプル：AI採点テスト（論述あり）",
+  "description": "AI採点の動作確認用サンプルです。選択式はアプリが自動採点し、論述と短答の不一致分はAIが採点します。",
+  "max_score": 100,
+  "passing_score": 70,
+  "time_limit_minutes": 20,
+  "grader": "ai",
+  "grading_guidelines": "論述は rubric の観点ごとに部分点を与える。誤字脱字は減点しない。",
+  "created_at": "2026-11-20T12:00:00",
+  "created_by": "Claude",
+  "tags": ["サンプル"]
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "title": "サンプル：一般常識テスト",
+  "description": "アプリの動作確認用サンプルです。単一選択・複数選択・短答の3形式、5問。自動採点。",
+  "max_score": 100,
+  "passing_score": 60,
+  "time_limit_minutes": 5,
+  "grader": "auto",
+  "shuffle_questions": false,
+  "created_at": "2026-11-20T12:00:00",
+  "created_by": "Claude",
+  "tags": ["サンプル"]
+}
