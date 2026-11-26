@@ -1,13 +1,13 @@
-# 受験ごとの解答データ（個人の成績）は管理しない
+# Per-attempt answer data (personal results) is not tracked
 tests/*/answers/
 **/tests/*/answers/
-# PyInstaller の中間生成物
+# PyInstaller intermediate files
 build/
 
-# サンプル以外の試験問題は公開しない
+# Only sample tests are published
 package/tests/*
 !package/tests/サンプル_*/
 
-# 配布物は GitHub Releases の zip で出す（build.bat が dist/ に生成）
+# Distributables ship as a GitHub Releases zip (build.bat outputs to dist/)
 ExamSimulator/
 dist/
