@@ -5,7 +5,9 @@ tests/*/answers/
 build/
 
 # サンプル以外の試験問題は公開しない
-ExamSimulator/tests/*
-!ExamSimulator/tests/サンプル_*/
 package/tests/*
 !package/tests/サンプル_*/
+
+# 配布物は GitHub Releases の zip で出す（build.bat が dist/ に生成）
+ExamSimulator/
+dist/
